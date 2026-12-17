@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://khoanguyen1192.github.io/kdren/sitemap.xml
+Sitemap: https://khoanguyen1192.github.io/kdren-indie/sitemap.xml

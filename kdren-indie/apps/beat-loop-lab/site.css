@@ -1,0 +1,13 @@
+:root { color-scheme: dark; background: #15121b; color: #f1ecf3; font: 16px/1.65 system-ui, sans-serif; }
+body { margin: 0; }
+main { width: min(100% - 2.5rem, 46rem); margin: 3rem auto; }
+a { color: #e0edaa; overflow-wrap: anywhere; }
+a:focus-visible { outline: 2px solid #c3adf5; outline-offset: 4px; }
+nav { display: flex; flex-wrap: wrap; gap: .4rem 1.35rem; align-items: baseline; }
+nav strong { margin-right: auto; }
+h1 { font-size: clamp(2.2rem, 8vw, 3.6rem); line-height: 1.06; letter-spacing: -.035em; margin: 2rem 0 .4rem; }
+h2 { font-size: 1.35rem; margin: 2rem 0 .5rem; }
+p { margin: .5rem 0 1rem; }
+.date, footer { color: #b8aebf; }
+section[lang="vi"] { border-top: 1px solid #50435e; margin-top: 3rem; }
+footer { margin-top: 2.5rem; }
